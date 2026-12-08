@@ -1,0 +1,105 @@
+@use "generales" as g;
+
+
+.main {
+    .inicio {
+        background-image: url("../../img/fondo-introduccion.webp");
+
+
+        .contenidoIntroduccion {
+            padding: 40px 24px 56px 24px;
+            display: grid;
+            justify-items: flex-start;
+            grid-template-columns: 2fr 1fr;
+
+            .p-dispobible {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding-bottom: 20px;
+                font-size: 14px;
+            }
+
+            h1 {
+                font-size: 88px;
+                font-weight: 800;
+                color: g.$Texto;
+                grid-column: 1/2;
+                padding-bottom: 20px;
+
+                .nombre {
+                    color: g.$azul;
+                }
+            }
+
+            .p-frontdev {
+                font-size: 18px;
+                grid-column: 1/2;
+                padding-bottom: 16px;
+            }
+
+            .p-dispobible::before {
+                content: "";
+                display: inline-block;
+                height: 8px;
+                width: 8px;
+                border-radius: 50%;
+                background: g.$VerdeDisponibilidad;
+                box-shadow: 0 0 8px g.$VerdeDisponibilidad;
+            }
+
+            .botones {
+                display: flex;
+                gap: 10px;
+                grid-column: 1/2;
+                padding-bottom: 24px;
+            }
+
+            .p-presentacion {
+                grid-column: 1/2;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                font-size: 12px;
+                svg{
+                    width: 11px;
+                    height: 11px;
+                }
+            }
+        }
+    }
+
+    @include g.mobile {
+        .inicio {
+            min-height: 50vh;
+
+            .contenidoIntroduccion {
+                padding: 0.5rem;
+                gap: 10px;
+
+                p {
+                    .icono-disponible {
+                        width: 6px;
+                        height: 6px;
+                    }
+                }
+
+                h1 {
+                    font-size: 3rem;
+                }
+
+                .p-frontdev {
+                    font-size: 1.8rem;
+                }
+
+                .p-presentacion {
+                    font-size: 1.5rem;
+                }
+
+                .botones {
+                    display: none;
+                }
+            }
+        }
+    }
+}

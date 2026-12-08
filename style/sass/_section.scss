@@ -3,72 +3,6 @@
 .main {
     color: g.$parrafo;
 
-    a {
-        text-decoration: none;
-        color: g.$parrafo;
-        font-size: 1.5rem;
-    }
-
-    a:hover {
-        color: white;
-    }
-
-    .hr {
-        margin: 0;
-    }
-
-    h2 {
-        color: white;
-        font-size: 3rem;
-    }
-
-    h3 {
-        font-size: 2rem;
-    }
-
-    p {
-        font-size: 1.5rem;
-    }
-
-    button {
-        font-size: 1.5rem;
-    }
-
-    .introduccion {
-        background-image: url("../../img/fondo-introduccion.webp");
-        min-height: 50vh;
-
-        .contenidoIntroduccion {
-            padding: 2rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 20px;
-
-            h1 {
-                font-size: 5rem;
-                color: white;
-
-                .nombre {
-                    color: g.$azul;
-                }
-            }
-
-            .p-frontdev {
-                font-size: 2rem;
-            }
-
-            .p-presentacion {
-                max-width: 30rem;
-            }
-
-            .botones {
-                display: flex;
-                gap: 20px;
-            }
-        }
-    }
-
     .secciones {
         background-color: g.$fondoNegro;
         min-height: 80vh;
@@ -243,37 +177,6 @@
             font-size: 1.5rem;
         }
 
-        .introduccion {
-            min-height: 50vh;
-
-            .contenidoIntroduccion {
-                padding: 0.5rem;
-                gap: 10px;
-
-                p {
-                    .icono-disponible {
-                        width: 6px;
-                        height: 6px;
-                    }
-                }
-
-                h1 {
-                    font-size: 3rem;
-                }
-
-                .p-frontdev {
-                    font-size: 1.8rem;
-                }
-
-                .p-presentacion {
-                    font-size: 1.5rem;
-                }
-
-                .botones {
-                    display: none;
-                }
-            }
-        }
 
         .secciones {
             min-height: 50vh;
