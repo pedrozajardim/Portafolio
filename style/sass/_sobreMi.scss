@@ -1,0 +1,140 @@
+@use "generales" as g;
+
+.main {
+    .secciones {
+        .contenido {
+            padding: 40px 24px 56px 100px;
+
+            .divSobreMi {
+                width: 100%;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+                justify-items: center;
+
+                h2 {
+                    font-size: 30px;
+                    font-weight: 700;
+                    padding-bottom: 16px;
+
+                    .h2SobreMi {
+                        color: g.$Primario;
+                    }
+                }
+
+                .bio {
+                    p {
+                        font-size: 14px;
+                        color: g.$Secundario;
+                        padding-bottom: 20px;
+                    }
+                }
+
+
+
+                .seccionesSobreMi {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-evenly;
+                    gap: 8px;
+
+                    .card {
+                        width: 18rem;
+
+                        .card-body {
+                            background-color: #0f0f1c;
+                            border: 1px solid g.$FondoSuave;
+                            border-radius: 16px;
+
+                            h5 {
+                                font-size: 20px;
+                                font-weight: 700;
+                                color: g.$Primario;
+                            }
+
+                            p {
+                                color: g.$Secundario;
+                                font-size: 12px;
+                            }
+                        }
+                    }
+                }
+
+
+
+                .card-imagen {
+                    max-height: 288px;
+                    max-width: 288px;
+
+                    .card-img {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-end;
+
+                        h5 {
+                            color: g.$VerdeDisponibilidad;
+                            font-size: 15px;
+                            background-color: g.$Fondo;
+                            border: 1px solid g.$VerdeDisponibilidad;
+                            border-radius: 10px;
+                            padding: 6px 10px;
+
+                        }
+
+                        img {
+                            max-height: 100%;
+                            max-width: 100%;
+                            padding-bottom: 10px;
+                        }
+
+                        .card-info {
+                            padding: 0px 10px;
+                            border: 1px solid g.$Borde;
+                            border-radius: 10px;
+                            background-color: g.$FondoSuave;
+
+                            span {
+                                color: g.$Secundario;
+                                font-size: 12px;
+                            }
+
+                            .name {
+                                color: g.$Texto;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @include g.mobile {
+        .section {
+            .contenido {
+                .divSobreMi {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .imagen {
+                        img {
+                            max-height: 20rem;
+                            max-width: 100%;
+                        }
+                    }
+
+                    .seccionesSobreMi {
+                        padding: 1rem;
+                        gap: 10px;
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+
+                        .card {
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

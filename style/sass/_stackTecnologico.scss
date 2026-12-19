@@ -1,0 +1,56 @@
+@use "generales" as g;
+
+.main {
+    .secciones {
+        .contenido {
+            .herramientasUsadas {
+                .stack {
+                    display: flex;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                    list-style: none;
+                    padding: 0;
+
+                    li {
+                        font-size: 14px;
+                        font-weight: 500;
+                        display: flex;
+                        align-items: center;
+                        gap: 0.5rem;
+                        color: g.$Secundario;
+                        background-color: g.$FondoSuave;
+                        border: 1px solid g.$Borde;
+                        padding: 6px 12px;
+                        border-radius: 10px;
+
+                        &::before{
+                            content: "";
+                            width: 6px;
+                            height: 6px;
+                            border-radius: 50%;
+                            background: var(--dot);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @include g.mobile {
+
+        .herramientasUsadas {
+            .stack {
+                gap: 1.5rem;
+
+                li i {
+                    font-size: 3rem;
+                }
+
+                li span {
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+}

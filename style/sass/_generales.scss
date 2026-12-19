@@ -34,6 +34,7 @@ $VerdeDisponibilidad: #4ade80 ;
 
 
 
+
 @mixin mobile{
     @media (min-width:390PX)  and (max-width: 768px){
         @content;

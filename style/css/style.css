@@ -54,16 +54,21 @@ header .btnCv {
 .main {
   color: #a1a1aa;
 }
+.main .hr {
+  margin: 0;
+}
 .main .secciones {
   background-color: #0a0a0f;
-  min-height: 80vh;
+  min-height: 32px;
 }
 .main .secciones .contenido {
   padding: 2rem;
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 20px;
+}
+.main .secciones .contenido h2 {
+  color: #f0f0f5;
 }
 .main .secciones .contenido .pTitulo {
   align-self: flex-start;
@@ -71,55 +76,6 @@ header .btnCv {
   display: flex;
   justify-content: flex-start;
   color: #7b7fff;
-}
-.main .secciones .contenido .divSobreMi {
-  width: 100%;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 2rem;
-  align-items: center;
-}
-.main .secciones .contenido .divSobreMi p {
-  font-size: 1.5rem;
-}
-.main .secciones .contenido .divSobreMi .h2SobreMi {
-  color: #7b7fff;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  gap: 20px;
-  margin-top: 1.5rem;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi h5 {
-  color: #7b7fff;
-  font-size: 2rem;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi .card {
-  width: 18rem;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body {
-  background-color: #0f1024;
-  border: 1px solid rgba(124, 131, 255, 0.12);
-  border-radius: 16px;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body h5 {
-  color: #7b7fff;
-}
-.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body p {
-  color: #a1a1aa;
-  font-size: 1rem;
-}
-.main .secciones .contenido .divSobreMi .imagen {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.main .secciones .contenido .divSobreMi .imagen img {
-  max-height: 25em;
-  max-width: 100%;
-  height: auto;
 }
 .main .secciones .contenido .c-proyectos {
   display: flex;
@@ -136,30 +92,6 @@ header .btnCv {
   background-image: url("../../img/fondo-introduccion.webp");
   color: #a1a1aa;
   text-align: center;
-}
-.main .secciones .contenido .herramientasUsadas .stack {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-  list-style: none;
-  padding: 0;
-}
-.main .secciones .contenido .herramientasUsadas .stack li {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  color: #7b7fff;
-}
-.main .secciones .contenido .herramientasUsadas .stack li i {
-  font-size: 3.5rem;
-}
-.main .secciones .contenido .herramientasUsadas .stack li span {
-  font-size: 1.5rem;
-}
-.main .secciones .contenido .herramientasUsadas .stack .devicon-github-original {
-  color: white;
 }
 .main .secciones .contenido .trayectoria {
   display: flex;
@@ -204,24 +136,6 @@ header .btnCv {
   .main .secciones .contenido .pTitulo {
     font-size: 1.8rem;
   }
-  .main .secciones .contenido .divSobreMi {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .main .secciones .contenido .divSobreMi .imagen img {
-    max-height: 20rem;
-    max-width: 100%;
-  }
-  .main .secciones .contenido .divSobreMi .seccionesSobreMi {
-    padding: 1rem;
-    gap: 10px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .main .secciones .contenido .divSobreMi .seccionesSobreMi .card {
-    width: 100%;
-  }
   .main .secciones .contenido .c-proyectos {
     flex-direction: column;
     gap: 10px;
@@ -243,15 +157,6 @@ header .btnCv {
   }
   .main .secciones .contenido .c-proyectos .card .card-body .card-text {
     font-size: 1.5rem;
-  }
-  .main .secciones .contenido .herramientasUsadas .stack {
-    gap: 1.5rem;
-  }
-  .main .secciones .contenido .herramientasUsadas .stack li i {
-    font-size: 3rem;
-  }
-  .main .secciones .contenido .herramientasUsadas .stack li span {
-    font-size: 1.2rem;
   }
   .main .secciones .contenido .trayectoria {
     gap: 1rem;
@@ -285,9 +190,10 @@ footer p {
 }
 .main .inicio {
   background-image: url("../../img/fondo-introduccion.webp");
+  min-height: 520 px;
 }
 .main .inicio .contenidoIntroduccion {
-  padding: 40px 24px 56px 24px;
+  padding: 40px 24px 56px 100px;
   display: grid;
   justify-items: flex-start;
   grid-template-columns: 2fr 1fr;
@@ -313,6 +219,11 @@ footer p {
   font-size: 18px;
   grid-column: 1/2;
   padding-bottom: 16px;
+}
+.main .inicio .contenidoIntroduccion .p-bio {
+  grid-column: 1/2;
+  font-size: 14px;
+  padding-bottom: 28px;
 }
 .main .inicio .contenidoIntroduccion .p-dispobible::before {
   content: "";
@@ -363,6 +274,147 @@ footer p {
   }
   .main .inicio .contenidoIntroduccion .botones {
     display: none;
+  }
+}
+
+.main .secciones .contenido {
+  padding: 40px 24px 56px 100px;
+}
+.main .secciones .contenido .divSobreMi {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  justify-items: center;
+}
+.main .secciones .contenido .divSobreMi h2 {
+  font-size: 30px;
+  font-weight: 700;
+  padding-bottom: 16px;
+}
+.main .secciones .contenido .divSobreMi h2 .h2SobreMi {
+  color: #818cf8;
+}
+.main .secciones .contenido .divSobreMi .bio p {
+  font-size: 14px;
+  color: #8b8ba8;
+  padding-bottom: 20px;
+}
+.main .secciones .contenido .divSobreMi .seccionesSobreMi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 8px;
+}
+.main .secciones .contenido .divSobreMi .seccionesSobreMi .card {
+  width: 18rem;
+}
+.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body {
+  background-color: #0f0f1c;
+  border: 1px solid #1a1a2e;
+  border-radius: 16px;
+}
+.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body h5 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #818cf8;
+}
+.main .secciones .contenido .divSobreMi .seccionesSobreMi .card .card-body p {
+  color: #8b8ba8;
+  font-size: 12px;
+}
+.main .secciones .contenido .divSobreMi .card-imagen {
+  max-height: 288px;
+  max-width: 288px;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img h5 {
+  color: #4ade80;
+  font-size: 15px;
+  background-color: #09090f;
+  border: 1px solid #4ade80;
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img img {
+  max-height: 100%;
+  max-width: 100%;
+  padding-bottom: 10px;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img .card-info {
+  padding: 0px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background-color: #1a1a2e;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img .card-info span {
+  color: #8b8ba8;
+  font-size: 12px;
+}
+.main .secciones .contenido .divSobreMi .card-imagen .card-img .card-info .name {
+  color: #f0f0f5;
+}
+@media (min-width: 390PX) and (max-width: 768px) {
+  .main .section .contenido .divSobreMi {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .main .section .contenido .divSobreMi .imagen img {
+    max-height: 20rem;
+    max-width: 100%;
+  }
+  .main .section .contenido .divSobreMi .seccionesSobreMi {
+    padding: 1rem;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .main .section .contenido .divSobreMi .seccionesSobreMi .card {
+    width: 100%;
+  }
+}
+
+.main .secciones .contenido .herramientasUsadas .stack {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+.main .secciones .contenido .herramientasUsadas .stack li {
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #8b8ba8;
+  background-color: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+.main .secciones .contenido .herramientasUsadas .stack li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--dot);
+}
+@media (min-width: 390PX) and (max-width: 768px) {
+  .main .herramientasUsadas .stack {
+    gap: 1.5rem;
+  }
+  .main .herramientasUsadas .stack li i {
+    font-size: 3rem;
+  }
+  .main .herramientasUsadas .stack li span {
+    font-size: 1.2rem;
   }
 }
 
