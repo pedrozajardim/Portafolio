@@ -1,0 +1,44 @@
+@use "generales" as g;
+
+.main {
+    .secciones {
+        .contenido {
+            .h2-contacto{
+                font-size: 30px;
+                font-weight: 700;
+                .span-contacto{
+                    color: g.$Primario;
+                }
+            }
+
+            .contacto{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                p{
+                    font-size: 14px;
+                    padding-bottom: 24px;
+                    color: g.$Secundario;
+                    max-width: 557px;
+                }
+
+                .redes {
+                    padding-top: 24px;
+                    display: flex;
+                    gap: 28px;
+                    a{
+                        text-decoration: none;
+                        font-size: 14px;
+                        color: g.$Secundario;
+                        &:hover{
+                            color: g.$Texto;
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+
+    @include g.mobile {}
+}

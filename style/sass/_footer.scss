@@ -3,13 +3,16 @@
 
 footer{
     background-color: g.$fondoNegro;
-    color: g.$parrafo;
+
     display: flex;
     justify-content: space-around;
-    min-height: 5rem;
+    min-height: 28px;
+    padding-bottom: 28px;
+
     
     p{
-        font-size: 1.25rem;
+        font-size: 12px;
+        color: g.$Secundario;
     }
 }
 

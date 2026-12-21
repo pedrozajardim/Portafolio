@@ -79,10 +79,6 @@ header .btnCv {
   justify-content: flex-start;
   color: #7b7fff;
 }
-.main .secciones .contenido .redes {
-  display: flex;
-  gap: 20px;
-}
 @media (min-width: 390PX) and (max-width: 768px) {
   .main h2 {
     font-size: 2rem;
@@ -110,13 +106,14 @@ header .btnCv {
 
 footer {
   background-color: #0a0a0f;
-  color: #a1a1aa;
   display: flex;
   justify-content: space-around;
-  min-height: 5rem;
+  min-height: 28px;
+  padding-bottom: 28px;
 }
 footer p {
-  font-size: 1.25rem;
+  font-size: 12px;
+  color: #8b8ba8;
 }
 
 @media (min-width: 390PX) and (max-width: 768px) {
@@ -460,6 +457,38 @@ footer p {
   .main .c-proyectos .card .card-body .card-text {
     font-size: 1.5rem;
   }
+}
+
+.main .secciones .contenido .h2-contacto {
+  font-size: 30px;
+  font-weight: 700;
+}
+.main .secciones .contenido .h2-contacto .span-contacto {
+  color: #818cf8;
+}
+.main .secciones .contenido .contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.main .secciones .contenido .contacto p {
+  font-size: 14px;
+  padding-bottom: 24px;
+  color: #8b8ba8;
+  max-width: 557px;
+}
+.main .secciones .contenido .contacto .redes {
+  padding-top: 24px;
+  display: flex;
+  gap: 28px;
+}
+.main .secciones .contenido .contacto .redes a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #8b8ba8;
+}
+.main .secciones .contenido .contacto .redes a:hover {
+  color: #f0f0f5;
 }
 
 /*# sourceMappingURL=style.css.map */
