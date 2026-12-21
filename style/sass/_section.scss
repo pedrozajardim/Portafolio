@@ -3,10 +3,11 @@
 .main {
     color: g.$parrafo;
 
-    .hr{
+    .hr {
         margin: 0;
 
     }
+
     .secciones {
         background-color: g.$fondoNegro;
         min-height: 32px;
@@ -16,8 +17,11 @@
             display: flex;
             flex-direction: column;
             gap: 20px;
-            h2{
+
+            h2 {
                 color: g.$Texto;
+                font-size: 24px;
+                font-weight: 700;
             }
 
             .pTitulo {
@@ -28,45 +32,8 @@
                 color: g.$azul;
             }
 
-            .c-proyectos {
-                display: flex;
-                gap: 60px;
-
-                .card {
-                    width: 30rem;
-
-                    .card-img-top {
-                        width: 100%;
-                        height: 300px;
-                    }
-
-                    .card-body {
-                        background-image: url("../../img/fondo-introduccion.webp");
-                        color: g.$parrafo;
-                        text-align: center;
-                    }
-                }
-            }
 
 
-            .trayectoria {
-                display: flex;
-                flex-direction: column;
-                gap: 2rem;
-
-                .seccionesTrayectoria {
-                    display: flex;
-                    justify-content: space-between;
-                    width: 500px;
-                    background-color: #1e293b;
-                    border-radius: 5%;
-                    padding: 1rem;
-
-                    h3 {
-                        color: white;
-                    }
-                }
-            }
 
             .redes {
                 display: flex;
@@ -96,52 +63,17 @@
 
         .secciones {
             min-height: 50vh;
+
             .contenido {
                 padding: 0.5rem;
                 gap: 10px;
+
                 .pTitulo {
                     font-size: 1.8rem;
                 }
 
-                .c-proyectos {
-                    flex-direction: column;
-                    gap: 10px;
-                    .card {
-                        width: 300px;
-                        .card-img-top {
-                            display: none;
-                        }
-                        h5 {
-                            font-size: 1.6rem;
-                        }
-                        a {
-                            font-size: 0.5rem;
-                        }
-                        .card-body {
-                            a {
-                                font-size: 1.5rem;
-                            }
-                            .card-text {
-                                font-size: 1.5rem;
-                            }
-                        }
-                    }
-                }
 
 
-                .trayectoria {
-                    gap: 1rem;
-
-                    .seccionesTrayectoria {
-                        width: 100%;
-                        padding: 0.5rem;
-                    }
-
-                    div {
-                        min-width: 0;
-                        word-wrap: break-word;
-                    }
-                }
             }
         }
     }

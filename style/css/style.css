@@ -69,6 +69,8 @@ header .btnCv {
 }
 .main .secciones .contenido h2 {
   color: #f0f0f5;
+  font-size: 24px;
+  font-weight: 700;
 }
 .main .secciones .contenido .pTitulo {
   align-self: flex-start;
@@ -76,38 +78,6 @@ header .btnCv {
   display: flex;
   justify-content: flex-start;
   color: #7b7fff;
-}
-.main .secciones .contenido .c-proyectos {
-  display: flex;
-  gap: 60px;
-}
-.main .secciones .contenido .c-proyectos .card {
-  width: 30rem;
-}
-.main .secciones .contenido .c-proyectos .card .card-img-top {
-  width: 100%;
-  height: 300px;
-}
-.main .secciones .contenido .c-proyectos .card .card-body {
-  background-image: url("../../img/fondo-introduccion.webp");
-  color: #a1a1aa;
-  text-align: center;
-}
-.main .secciones .contenido .trayectoria {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-}
-.main .secciones .contenido .trayectoria .seccionesTrayectoria {
-  display: flex;
-  justify-content: space-between;
-  width: 500px;
-  background-color: #1e293b;
-  border-radius: 5%;
-  padding: 1rem;
-}
-.main .secciones .contenido .trayectoria .seccionesTrayectoria h3 {
-  color: white;
 }
 .main .secciones .contenido .redes {
   display: flex;
@@ -135,39 +105,6 @@ header .btnCv {
   }
   .main .secciones .contenido .pTitulo {
     font-size: 1.8rem;
-  }
-  .main .secciones .contenido .c-proyectos {
-    flex-direction: column;
-    gap: 10px;
-  }
-  .main .secciones .contenido .c-proyectos .card {
-    width: 300px;
-  }
-  .main .secciones .contenido .c-proyectos .card .card-img-top {
-    display: none;
-  }
-  .main .secciones .contenido .c-proyectos .card h5 {
-    font-size: 1.6rem;
-  }
-  .main .secciones .contenido .c-proyectos .card a {
-    font-size: 0.5rem;
-  }
-  .main .secciones .contenido .c-proyectos .card .card-body a {
-    font-size: 1.5rem;
-  }
-  .main .secciones .contenido .c-proyectos .card .card-body .card-text {
-    font-size: 1.5rem;
-  }
-  .main .secciones .contenido .trayectoria {
-    gap: 1rem;
-  }
-  .main .secciones .contenido .trayectoria .seccionesTrayectoria {
-    width: 100%;
-    padding: 0.5rem;
-  }
-  .main .secciones .contenido .trayectoria div {
-    min-width: 0;
-    word-wrap: break-word;
   }
 }
 
@@ -415,6 +352,113 @@ footer p {
   }
   .main .herramientasUsadas .stack li span {
     font-size: 1.2rem;
+  }
+}
+
+.main .trayectoria {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 56px;
+}
+.main .trayectoria .seccionesTrayectoria {
+  display: flex;
+  justify-content: space-between;
+  max-width: 672px;
+  max-height: 100px;
+  background-color: #1e293b;
+  border-radius: 16px;
+  padding: 14px 16px;
+}
+.main .trayectoria .seccionesTrayectoria h3 {
+  font-size: 13px;
+  font-weight: 400;
+  color: #f0f0f5;
+}
+.main .trayectoria .seccionesTrayectoria p {
+  font-size: 12px;
+  color: #8b8ba8;
+}
+.main .trayectoria .seccionesTrayectoria .fecha {
+  background-color: #1a1a2e;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+@media (min-width: 390PX) and (max-width: 768px) {
+  .main .trayectoria {
+    gap: 1rem;
+  }
+  .main .trayectoria .seccionesTrayectoria {
+    width: 100%;
+    padding: 0.5rem;
+  }
+  .main .trayectoria div {
+    min-width: 0;
+    word-wrap: break-word;
+  }
+}
+
+.main .secciones .contenido .c-proyectos {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+.main .secciones .contenido .c-proyectos a {
+  text-decoration: none;
+}
+.main .secciones .contenido .c-proyectos a .card {
+  min-width: 440px;
+}
+.main .secciones .contenido .c-proyectos a .card .card-img-top {
+  width: 100%;
+  height: 176px;
+}
+.main .secciones .contenido .c-proyectos a .card .card-body {
+  background-image: url("../../img/fondo-introduccion.webp");
+  color: #a1a1aa;
+  text-align: center;
+}
+.main .secciones .contenido .c-proyectos a .card .card-body .card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f0f0f5;
+}
+.main .secciones .contenido .c-proyectos a .card .card-body .card-text {
+  font-size: 14px;
+  color: #8b8ba8;
+}
+.main .secciones .contenido .c-proyectos a .card .card-body ul {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+}
+.main .secciones .contenido .c-proyectos a .card .card-body ul .chip {
+  background-color: #1a1a2e;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+@media (min-width: 390PX) and (max-width: 768px) {
+  .main .c-proyectos {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .main .c-proyectos .card {
+    width: 300px;
+  }
+  .main .c-proyectos .card .card-img-top {
+    display: none;
+  }
+  .main .c-proyectos .card h5 {
+    font-size: 1.6rem;
+  }
+  .main .c-proyectos .card a {
+    font-size: 0.5rem;
+  }
+  .main .c-proyectos .card .card-body a {
+    font-size: 1.5rem;
+  }
+  .main .c-proyectos .card .card-body .card-text {
+    font-size: 1.5rem;
   }
 }
 

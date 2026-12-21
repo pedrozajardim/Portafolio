@@ -1,0 +1,91 @@
+@use "generales" as g;
+
+.main {
+    .secciones {
+        .contenido {
+            .c-proyectos {
+                display: flex;
+                gap: 24px;
+                justify-content: center;
+
+
+                a {
+                    text-decoration: none;
+                    .card {
+                        min-width: 440px;
+
+                        .card-img-top {
+                            width: 100%;
+                            height: 176px;
+                        }
+
+                        .card-body {
+                            background-image: url("../../img/fondo-introduccion.webp");
+                            color: g.$parrafo;
+                            text-align: center;
+
+                            .card-title {
+                                font-size: 20px;
+                                font-weight: 700;
+                                color: g.$Texto;
+                            }
+
+                            .card-text {
+                                font-size: 14px;
+                                color: g.$Secundario;
+                            }
+
+                            ul {
+                                list-style: none;
+                                display: flex;
+                                gap: 6px;
+
+                                .chip {
+                                    background-color: g.$FondoSuave;
+                                    padding: 2px 8px;
+                                    border-radius: 10px;
+                                }
+                            }
+
+                        }
+                    }
+
+                }
+            }
+
+        }
+    }
+
+    @include g.mobile {
+        .c-proyectos {
+            flex-direction: column;
+            gap: 10px;
+
+            .card {
+                width: 300px;
+
+                .card-img-top {
+                    display: none;
+                }
+
+                h5 {
+                    font-size: 1.6rem;
+                }
+
+                a {
+                    font-size: 0.5rem;
+                }
+
+                .card-body {
+                    a {
+                        font-size: 1.5rem;
+                    }
+
+                    .card-text {
+                        font-size: 1.5rem;
+                    }
+                }
+            }
+        }
+    }
+}

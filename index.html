@@ -24,7 +24,8 @@
         <nav class="navbar navbar-expand-md header" data-bs-theme="dark">
             <div class="container-fluid">
                 <div>
-                    <a class="navbar-brand"  href="#">jesusPedroza<span class="punto">.</span><span class="dev">dev</span></a>
+                    <a class="navbar-brand" href="#">jesusPedroza<span class="punto">.</span><span
+                            class="dev">dev</span></a>
                 </div>
 
                 <div>
@@ -55,7 +56,10 @@
                 <p class="p-dispobible">Disponible para trabajar</p>
                 <h1>Hola, soy <span class="nombre"><br>Jesús Pedroza</span> </h1>
                 <p class="p-frontdev">&lt;Frontend Developer /&gt; </p>
-                <p class="p-bio">Soy desarrollador web con formación en HTML, CSS, JavaScript, React y backend con Node.js, certificado por Coderhouse. Construyo aplicaciones web con interfaces adaptables a cualquier pantalla y APIs REST con Express, organizadas por capas. Busco mi primera oportunidad profesional para aportar y seguir creciendo.</p>
+                <p class="p-bio">Soy desarrollador web con formación en HTML, CSS, JavaScript, React y backend con
+                    Node.js, certificado por Coderhouse. Construyo aplicaciones web con interfaces adaptables a
+                    cualquier pantalla y APIs REST con Express, organizadas por capas. Busco mi primera oportunidad
+                    profesional para aportar y seguir creciendo.</p>
                 <div class="botones">
                     <a href="#proyectos" class="btn btn-dark a-botones">Ver proyectos</a>
                     <button class="btn btn-outline-light">Descargar CV</button>
@@ -165,34 +169,34 @@
                     </svg>Formación</p>
                 <h2>Trayectoria académica</h2>
                 <div class="trayectoria">
-                    <div class="seccionesTrayectoria" data-aos="fade-right">
+                    <div class="seccionesTrayectoria">
                         <div>
                             <p>Certificación</p>
                             <h3>Certificación en HTML y CSS</h3>
                             <p>Coder House</p>
                         </div>
                         <div>
-                            <p>23/04/2026</p>
+                            <p class="fecha">23/04/2026</p>
                         </div>
                     </div>
-                    <div class="seccionesTrayectoria" data-aos="fade-right">
+                    <div class="seccionesTrayectoria">
                         <div>
                             <p>Certificación</p>
                             <h3>Certificación en JavaScript</h3>
                             <p>Coder House</p>
                         </div>
                         <div>
-                            <p>28/05/2026</p>
+                            <p class="fecha">28/05/2026</p>
                         </div>
                     </div>
-                    <div class="seccionesTrayectoria" data-aos="fade-right">
+                    <div class="seccionesTrayectoria">
                         <div>
                             <p>Certificación</p>
                             <h3>Certificación en React</h3>
                             <p>Coder House</p>
                         </div>
                         <div>
-                            <p>28/08/2026</p>
+                            <p class="fecha">28/08/2026</p>
                         </div>
                     </div>
                 </div>
@@ -205,37 +209,44 @@
                         class="bi bi-dash-lg" viewBox="0 0 16 16" aria-hidden="true">
                         <path fill-rule="evenodd" d="M2 8a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11A.5.5 0 0 1 2 8" />
                     </svg>Proyectos</p>
+                <h2>Lo que he construido</h2>
                 <div class="c-proyectos">
-                    <div class="card">
-                        <img src="./img/proyecto-react.png" class="card-img-top"
-                            alt="Captura de la Zapatería Amaná hecha en React">
-                        <div class="card-body">
-                            <h3 class="card-title">Zapatería Amaná (React)</h3>
-                            <p class="card-text">E-commerce de zapatería desarrollado en React + Vite, con Sass para
-                                estilos. Implementa enrutamiento con react-router-dom (rutas dinámicas con useParams),
-                                manejo de estado global del carrito con Context API + useReducer, fetch de datos de
-                                productos, y componentes reutilizables siguiendo el patrón container/presentational
-                                (ItemListContainer, ItemDetail, Cart, etc.).
-                            </p>
-                            <a href="http://zapateria-amana.vercel.app" class="btn btn-outline-info" target="_blank">Ir
-                                al proyecto</a>
+                    <a href="http://zapateria-amana.vercel.app" target="_blank">
+                        <div class="card">
+                            <img src="./img/proyecto-react.png" class="card-img-top"
+                                alt="Captura de la Zapatería Amaná hecha en React">
+                            <div class="card-body">
+                                <h3 class="card-title">Zapatería Amaná</h3>
+                                <p class="card-text">E-commerce de calzado con carrito y órdenes de compra.
+                                </p>
+                                <ul>
+                                    <li class="chip">Javascript</li>
+                                    <li class="chip">Html5</li>
+                                    <li class="chip">Sass</li>
+                                    <li class="chip">+2</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
-                    <div class="card">
-                        <img src="./img/proyecto-javascritp.png" class="card-img-top"
-                            alt="Captura del software de gestión veterinaria en JavaScript">
-                        <div class="card-body">
-                            <h3 class="card-title">Software de Gestión Veterinaria (JavaScript nativo)</h3>
-                            <p class="card-text">Aplicación desarrollada como proyecto final del curso de JavaScript,
-                                aplicando los conceptos fundamentales del lenguaje sin frameworks. Gestiona tres áreas
-                                del negocio —veterinario, sala de baño (grooming) y ventas—, permitiendo registrar
-                                servicios y calcular el tiempo de atención según la hora de llegada y salida. El diseño
-                                visual fue trabajado con Sass.
-                            </p>
-                            <a href="http://gestor-de-veterinaria-8df50aox0.vercel.app" class="btn btn-outline-info"
-                                target="_blank">Ir al proyecto</a>
+                    </a>
+                    <a href="http://gestor-de-veterinaria-8df50aox0.vercel.app">
+                        <div class="card">
+                            <img src="./img/proyecto-javascritp.png" class="card-img-top"
+                                alt="Captura del software de gestión veterinaria en JavaScript">
+                            <div class="card-body">
+                                <h3 class="card-title">Software de Gestión Veterinaria</h3>
+                                <p class="card-text">Gestión de atención, grooming y ventas para veterinarias
+                                </p>
+    
+                                <ul>
+                                    <li class="chip">React</li>
+                                    <li class="chip">Vite</li>
+                                    <li class="chip">Sass</li>
+                                    <li class="chip">Firebase</li>
+                                    <li class="chip">+2</li>
+                                </ul>
+                            </div>
                         </div>
-                    </div>
+                    </a>
                 </div>
             </div>
         </section>
