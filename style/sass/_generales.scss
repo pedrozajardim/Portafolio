@@ -36,13 +36,13 @@ $VerdeDisponibilidad: #4ade80 ;
 
 
 @mixin mobile{
-    @media (min-width:390PX)  and (max-width: 768px){
+    @media (min-width:390PX)  and (max-width: 766px){
         @content;
     }
 }
 
 @mixin tablet{
-    @media (min-width: 768px) and (max-width: 1023px){
+    @media (min-width: 767px) and (max-width: 1023px){
         @content;
     }
 }

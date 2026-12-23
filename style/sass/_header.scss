@@ -52,4 +52,9 @@ header {
     .btnCv {
         font-size: 16px;
     }
+
+    @include g.tablet{
+        position: none;
+        max-height: 56px;
+    }
 }

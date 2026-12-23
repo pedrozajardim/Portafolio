@@ -50,6 +50,12 @@ header .nav-link:hover {
 header .btnCv {
   font-size: 16px;
 }
+@media (min-width: 767px) and (max-width: 1023px) {
+  header {
+    position: none;
+    max-height: 56px;
+  }
+}
 
 .main {
   color: #a1a1aa;
@@ -79,7 +85,7 @@ header .btnCv {
   justify-content: flex-start;
   color: #7b7fff;
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main h2 {
     font-size: 2rem;
   }
@@ -116,7 +122,7 @@ footer p {
   color: #8b8ba8;
 }
 
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   p {
     font-size: 0.8rem;
     padding: 1rem;
@@ -185,7 +191,7 @@ footer p {
   width: 11px;
   height: 11px;
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main .inicio {
     min-height: 50vh;
   }
@@ -292,7 +298,7 @@ footer p {
 .main .secciones .contenido .divSobreMi .card-imagen .card-img .card-info .name {
   color: #f0f0f5;
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main .section .contenido .divSobreMi {
     display: flex;
     flex-direction: column;
@@ -340,7 +346,7 @@ footer p {
   border-radius: 50%;
   background: var(--dot);
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main .herramientasUsadas .stack {
     gap: 1.5rem;
   }
@@ -381,7 +387,7 @@ footer p {
   padding: 2px 8px;
   border-radius: 10px;
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main .trayectoria {
     gap: 1rem;
   }
@@ -434,7 +440,7 @@ footer p {
   padding: 2px 8px;
   border-radius: 10px;
 }
-@media (min-width: 390PX) and (max-width: 768px) {
+@media (min-width: 390PX) and (max-width: 766px) {
   .main .c-proyectos {
     flex-direction: column;
     gap: 10px;
@@ -489,6 +495,121 @@ footer p {
 }
 .main .secciones .contenido .contacto .redes a:hover {
   color: #f0f0f5;
+}
+main .encabezado-ecomerce {
+  height: 300px;
+  background-color: #1a1a2e;
+  object-fit: cover;
+}
+main .encabezado-ecomerce .contenido-encabezado {
+  padding: 56px 24px 56px 100px;
+}
+main .encabezado-ecomerce .contenido-encabezado a {
+  color: #8b8ba8;
+  font-size: 14px;
+  text-decoration: none;
+}
+main .encabezado-ecomerce .contenido-encabezado a:hover {
+  color: #f0f0f5;
+}
+main .encabezado-ecomerce .contenido-encabezado div h1 {
+  color: #f0f0f5;
+  font-size: 60px;
+  font-weight: 800;
+}
+main .encabezado-ecomerce .contenido-encabezado div p {
+  color: #8b8ba8;
+  font-size: 18px;
+}
+main .detallado {
+  background-color: #09090f;
+}
+main .detallado .contenido-detalle {
+  padding: 32px 90px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+main .detallado .contenido-detalle .detalle {
+  grid-column: 1/2;
+}
+main .detallado .contenido-detalle .detalle div h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f0f0f5;
+}
+main .detallado .contenido-detalle .detalle div p {
+  font-size: 14px;
+  color: #8b8ba8;
+}
+main .detallado .contenido-detalle .detalle div ul li {
+  font-size: 14px;
+  color: #8b8ba8;
+}
+main .detallado .contenido-detalle .proyecto {
+  grid-column: 2/3;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta {
+  background-color: #1a1a2e;
+  border: 1px solid;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 16px;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta .a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta .a .demo {
+  background-color: #8b8ba8;
+  color: #09090f;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid;
+  padding: 4px 40px;
+  text-decoration: none;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta .a .demo:hover {
+  border-color: #f0f0f5;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta .a .codigo {
+  color: #f0f0f5;
+  background-color: #09090f;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 4px 40px;
+  text-decoration: none;
+  border: 1px solid #09090f;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta .a .codigo:hover {
+  border-color: #f0f0f5;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f0f0f5;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+main .detallado .contenido-detalle .proyecto .tarjeta ul li {
+  font-size: 14px;
+  font-weight: 600;
+  color: #8b8ba8;
+  background-color: #09090f;
+  padding: 4px 10px;
+  border: 1px solid;
+  border-radius: 16px;
 }
 
 /*# sourceMappingURL=style.css.map */

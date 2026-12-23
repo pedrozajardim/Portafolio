@@ -1,0 +1,150 @@
+@use "generales" as g;
+
+main {
+    .encabezado-ecomerce {
+        height: 300px;
+        background-color: g.$FondoSuave;
+        object-fit: cover;
+
+        .contenido-encabezado {
+            padding: 56px 24px 56px 100px;
+
+            a {
+
+                color: g.$Secundario;
+                font-size: 14px;
+                text-decoration: none;
+
+                &:hover {
+                    color: g.$Texto;
+                }
+            }
+
+            div {
+
+                h1 {
+                    color: g.$Texto;
+                    font-size: 60px;
+                    font-weight: 800;
+                }
+
+                p {
+                    color: g.$Secundario;
+                    font-size: 18px;
+                }
+            }
+        }
+
+    }
+
+    .detallado {
+        background-color: g.$Fondo;
+
+        .contenido-detalle {
+            padding: 32px 90px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+
+            .detalle {
+                grid-column: 1/2;
+
+
+                div {
+                    h2 {
+                        font-size: 20px;
+                        font-weight: 700;
+                        color: g.$Texto;
+                    }
+
+                    p {
+                        font-size: 14px;
+                        color: g.$Secundario;
+                    }
+
+                    ul {
+                        li {
+                            font-size: 14px;
+                            color: g.$Secundario;
+                        }
+                    }
+                }
+            }
+
+
+            .proyecto {
+                grid-column: 2/3;
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+
+                .tarjeta {
+                    background-color: g.$FondoSuave;
+                    border: 1px solid;
+                    border-radius: 16px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    padding: 10px 16px;
+
+                    .a {
+                        display: flex;
+                        flex-direction: column;
+                        gap: 8px;
+                        align-items: center;
+
+                        .demo {
+                            background-color: g.$Secundario ;
+                            color: g.$Fondo;
+                            font-size: 16px;
+                            border-radius: 10px;
+                            border: 1px solid ;
+                            padding: 4px 40px;
+                            text-decoration: none;
+                            &:hover{
+                                border-color: g.$Texto;
+                            }
+                        }
+
+                        .codigo {
+                            color: g.$Texto;
+                            background-color: g.$Fondo;
+                            font-size: 16px;
+                            border-radius: 10px;
+                            padding: 4px 40px;
+                            text-decoration: none;
+                            border: 1px solid g.$Fondo;
+                            &:hover{
+                                border-color: g.$Texto;
+                            }
+                        }
+
+                    }
+
+                    h3 {
+                        font-size: 14px;
+                        font-weight: 600;
+                        color: g.$Texto;
+                    }
+
+                    ul {
+                        list-style: none;
+                        display: flex;
+                        gap: 8px;
+                        flex-wrap: wrap;
+
+                        li {
+                            font-size: 14px;
+                            font-weight: 600;
+                            color: g.$Secundario;
+                            background-color: g.$Fondo;
+                            padding: 4px 10px;
+                            border: 1px solid;
+                            border-radius: 16px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
